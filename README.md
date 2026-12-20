@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/victor-bechelli-weiszflog-giorgi-804866217/" target="_blank">
+  <a href="https://www.linkedin.com/in/victor-bechelli-weiszflog-giorgi/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/vrito4020" target="_blank">
