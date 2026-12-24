@@ -33,6 +33,7 @@ Cientista de Dados focado em construir soluções **ponta a ponta (*End-to-End*)
 | Projeto | Problema & Solução | Principais Resultados | Stack |
 | :--- | :--- | :--- | :--- |
 | **[🛡️ Vigilante Parlamentar](https://github.com/vrito4020/vigilante-parlamentar)** | Auditoria cívica automatizada dos gastos da CEAP dos 513 deputados federais cruzando Câmara, Receita Federal (BrasilAPI) e TSE. | Detecção forense automatizada em tempo real com API + Frontend web em produção. | `FastAPI` `React` `SQLite` `Docker` |
+| **[🏥 Projeto ACEx (DATASUS)](https://github.com/vrito4020/projeto-acex)** | Previsão de tempo de internação (**387 mil AIHs** do SIHSUS) com validação cruzada temporal, tuning de 8 famílias de modelos e alerta de longa permanência (`> 7d`). | **`MAE 3,19d`** (`±2d = 65,7%`), **`ROC-AUC 0,886`**, **Lift 3,07x** no top 20% e **`R² 0,378`** (Tweedie). | `XGBoost` `LightGBM` `CatBoost` `PyTorch` |
 | **[📈 Rossmann Store Sales](https://github.com/vrito4020/Rossman_store_sales)** | Previsão de faturamento diário de **6 semanas** para 1.115 lojas com validação temporal (*5-fold CV*), API Flask e Bot do Telegram. | **€ 235,8M** projetados (856 lojas), `MAPE 13,1%` fora da amostra vs. `45,5%` do baseline. | `XGBoost` `Flask` `Boruta` `Telegram` |
 | **[🎯 Health Insurance Cross-Sell](https://github.com/vrito4020/pa004_health_insurance)** | Modelo de *Propensity Score* (*Learning to Rank*) para priorizar ligações comerciais em cross-sell de seguro automotivo (381 mil clientes). | **`ROC-AUC 0,858`**, **Lift 2,92x** no top 20% e **92,6% dos interessados** com apenas 40% das ligações. | `XGBoost` `Scikit-Learn` `Flask` `Google Sheets` |
 | **[🚀 House Rocket Insights](https://github.com/vrito4020/house_rocket)** | Dashboard interativo de imóveis em Seattle (21.613 casas) com mapas geográficos e recomendações automatizadas de compra/revenda. | **10.579 oportunidades** identificadas com **$ 1,20B** de lucro potencial e exportação CSV. | `Streamlit` `Plotly` `Docker` |
@@ -49,6 +50,7 @@ Cientista de Dados focado em construir soluções **ponta a ponta (*End-to-End*)
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
   <img src="https://img.shields.io/badge/XGBoost-EB5B2B?style=for-the-badge&logo=xgboost&logoColor=white" />
+  <img src="https://img.shields.io/badge/LightGBM-0284C7?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
   <br/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
