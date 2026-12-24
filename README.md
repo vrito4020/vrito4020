@@ -33,6 +33,7 @@ Cientista de Dados focado em construir soluções **ponta a ponta (*End-to-End*)
 | Projeto | Problema & Solução | Principais Resultados | Stack |
 | :--- | :--- | :--- | :--- |
 | **[🛡️ Vigilante Parlamentar](https://github.com/vrito4020/vigilante-parlamentar)** | Auditoria cívica automatizada dos gastos da CEAP dos 513 deputados federais cruzando Câmara, Receita Federal (BrasilAPI) e TSE. | Detecção forense automatizada em tempo real com API + Frontend web em produção. | `FastAPI` `React` `SQLite` `Docker` |
+| **[⛽ Data Pipeline ANP + TimesFM 3.0](https://github.com/vrito4020/data_pipeline_automation)** | Pipeline ETL quinzenal automatizado (**1990–2026**, **4,09 bi m³**) de dados abertos da ANP com dashboard interativo em 4 abas e previsão *zero-shot*. | **`MAPE 1,89%`** no Total Brasil em 2025 (**TimesFM 3.0**), **`2,76%`** em QAV (vs. `5,76%` Naive) e projeção `12m` (`p10–p90`). | `Dash` `Plotly` `TimesFM 3.0` `Docker` |
 | **[🏥 Projeto ACEx (DATASUS)](https://github.com/vrito4020/projeto-acex)** | Previsão de tempo de internação (**387 mil AIHs** do SIHSUS) com validação cruzada temporal, tuning de 8 famílias de modelos e alerta de longa permanência (`> 7d`). | **`MAE 3,19d`** (`±2d = 65,7%`), **`ROC-AUC 0,886`**, **Lift 3,07x** no top 20% e **`R² 0,378`** (Tweedie). | `XGBoost` `LightGBM` `CatBoost` `PyTorch` |
 | **[📈 Rossmann Store Sales](https://github.com/vrito4020/Rossman_store_sales)** | Previsão de faturamento diário de **6 semanas** para 1.115 lojas com validação temporal (*5-fold CV*), API Flask e Bot do Telegram. | **€ 235,8M** projetados (856 lojas), `MAPE 13,1%` fora da amostra vs. `45,5%` do baseline. | `XGBoost` `Flask` `Boruta` `Telegram` |
 | **[🎯 Health Insurance Cross-Sell](https://github.com/vrito4020/pa004_health_insurance)** | Modelo de *Propensity Score* (*Learning to Rank*) para priorizar ligações comerciais em cross-sell de seguro automotivo (381 mil clientes). | **`ROC-AUC 0,858`**, **Lift 2,92x** no top 20% e **92,6% dos interessados** com apenas 40% das ligações. | `XGBoost` `Scikit-Learn` `Flask` `Google Sheets` |
@@ -56,6 +57,7 @@ Cientista de Dados focado em construir soluções **ponta a ponta (*End-to-End*)
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dash-008DE4?style=for-the-badge&logo=plotly&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
